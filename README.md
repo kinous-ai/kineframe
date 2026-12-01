@@ -1,7 +1,7 @@
 # kineframe
 
 Companion repository of *Reference frames are the static limit of a dynamical representation* (S. Goria,
-[arXiv:XXXX.XXXXX](https://arxiv.org/abs/XXXX.XXXXX)).
+[arXiv:2611.39629](https://arxiv.org/abs/2611.39629)).
 
 ![Four YCB bananas with the same shape, thrown the same way, take different paths; the replay shows each hidden mass](media/banana_throws.gif)
 
